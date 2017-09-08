@@ -1,0 +1,1 @@
+Honestly, not sure what I'm really gonna  his for. Right now, just a list of Demons/Devils I'm gonna use.
