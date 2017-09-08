@@ -1,3 +1,3 @@
-*Ratatoskr
-*Suicide King (Charlemange)
-*Amduscias
++ Ratatoskr
++ Suicide King (Charlemange)
++ Amduscias
